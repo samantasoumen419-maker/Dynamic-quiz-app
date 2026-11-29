@@ -1,0 +1,108 @@
+
+      <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>AI Quiz Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <main class="card">
+
+        <section id="start-screen">
+            <h1>AI Quiz Generator</h1>
+            <p class="sub">Test your knowledge with AI-generated quizzes.</p>
+
+            <label for="topic">Enter Your Topic</label>
+            <input
+                type="text"
+                id="topic"
+                placeholder="e.g. Python, JavaScript, Science..."
+                autocomplete="off"
+            >
+
+            <label>Select Difficulty</label>
+
+            <div class="diff-group">
+                <button type="button" class="diff active" data-value="easy">
+                    Easy
+                    <small>30 Seconds</small>
+                </button>
+
+                <button type="button" class="diff" data-value="medium">
+                    Medium
+                    <small>20 Seconds</small>
+                </button>
+
+                <button type="button" class="diff" data-value="hard">
+                    Hard
+                    <small>15 Seconds</small>
+                </button>
+            </div>
+
+            <div id="error" class="error hidden" role="alert"></div>
+
+            <button type="button" id="start-btn" class="primary">
+                Start Quiz
+            </button>
+        </section>
+
+        <section id="loading-screen" class="hidden">
+            <h2>Generating Your Quiz</h2>
+            <div class="spinner"></div>
+            <p class="sub">AI is preparing your questions. Please wait...</p>
+        </section>
+
+        <section id="quiz-screen" class="hidden">
+
+            <div class="top">
+                <span id="progress">Question 1 / 5</span>
+                <span id="timer">30 Sec</span>
+            </div>
+
+            <div class="bar">
+                <div id="bar-fill" style="width: 20%;"></div>
+            </div>
+
+            <div class="top" style="margin-top: 18px;">
+                <span id="score">Score: 0</span>
+            </div>
+
+            <h2 id="question">Question will appear here.</h2>
+
+            <div id="options"></div>
+
+            <p id="explanation" class="explanation" aria-live="polite"></p>
+
+            <button type="button" id="next-btn" class="primary hidden">
+                Next Question
+            </button>
+
+        </section>
+
+        <section id="result-screen" class="hidden">
+            <h1>Quiz Completed!</h1>
+            <p class="sub">Here is your final performance.</p>
+
+            <div id="final-score" class="big">0</div>
+
+            <h2>Your Final Score</h2>
+
+            <p id="summary" class="sub">
+                You answered 0 out of 5 correctly.
+            </p>
+
+            <button type="button" id="restart-btn" class="primary">
+                Try Another Quiz
+            </button>
+        </section>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
