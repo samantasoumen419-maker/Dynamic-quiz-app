@@ -218,25 +218,4 @@ input {
     }
 }
 
-.home-btn {
-    position: fixed;
-    top: 20px;
-    right: 25px;
-    z-index: 9999;
-    display: inline-block;
-    text-decoration: none;
-    background: #65b5f5;
-    color: white;
-    padding: 10px 25px;
-    border: 1px solid #4a9fe8;
-    border-radius: 25px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    pointer-events: auto;
-}
 
-.home-btn:hover {
-    background: #4a9fe8;
-    color: white;
-}
