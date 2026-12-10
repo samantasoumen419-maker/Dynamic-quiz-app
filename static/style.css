@@ -210,6 +210,14 @@ input {
     }
 }
 
+
+
+@media (max-width: 480px) {
+    .card {
+        padding: 20px;
+    }
+}
+
 .home-btn {
     position: fixed;
     top: 20px;
@@ -218,9 +226,9 @@ input {
     display: inline-block;
     text-decoration: none;
     background: #65b5f5;
-    color: #245c3b;
+    color: white;
     padding: 10px 25px;
-    border: 1px solid #579b6a;
+    border: 1px solid #4a9fe8;
     border-radius: 25px;
     font-size: 16px;
     font-weight: bold;
@@ -229,12 +237,6 @@ input {
 }
 
 .home-btn:hover {
-    background: #72c98d;
+    background: #4a9fe8;
     color: white;
-}
-
-@media (max-width: 480px) {
-    .card {
-        padding: 20px;
-    }
 }
