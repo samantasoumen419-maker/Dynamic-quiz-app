@@ -210,6 +210,29 @@ input {
     }
 }
 
+.home-btn {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+    z-index: 9999;
+    display: inline-block;
+    text-decoration: none;
+    background: #90d9a5;
+    color: #245c3b;
+    padding: 10px 25px;
+    border: 1px solid #579b6a;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+.home-btn:hover {
+    background: #72c98d;
+    color: white;
+}
+
 @media (max-width: 480px) {
     .card {
         padding: 20px;
